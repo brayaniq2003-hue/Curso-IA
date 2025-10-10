@@ -233,7 +233,6 @@ Diagrama de flujo
 ┌───────────────────────┐
 │ ¿Regresar al menú?   │
 └───────────┬───────────┘
-
             ↓ (Sí)
      ┗───────────────────┛ (Volver a "Mostrar Menú")
             ↓ (No)
